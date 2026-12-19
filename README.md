@@ -1,10 +1,13 @@
 # World's Worst Alarm Clock: Wake the Cat
 
-One funny one-line take on the world's worst alarm clock trying to wake
-the cat, built for make.fun's "World's Worst Alarm Clock: Wake the Cat"
-bounty.
+One funny, caption-free image for make.fun's "World's Worst Alarm Clock:
+Wake the Cat" bounty. The entry is the image itself — no line of text.
 
-> My alarm clock screams like a smoke detector at 6 a.m., and the cat just opens one eye, sighs, and goes back to sleep — directly on my face.
+The picture shows an original-design red alarm clock, exhausted and
+desperate — ringing wildly, jumping in the air, shouting with its whole
+body — failing completely to wake an impossibly sleepy orange tabby cat
+sprawled belly-up on the bed in blissful sleep. No captions, no words,
+no letters anywhere in the picture.
 
 ## How to run
 
@@ -12,8 +15,9 @@ bounty.
 python3 -P -s main.py
 ```
 
-This writes the one line (140 characters) to `$MAKEFUN_OUTPUT_DIR/entry.txt`
-(`MAKEFUN_OUTPUT_DIR` defaults to `/output`).
+This copies the shipped `entry.png` (1024x1024, under the 1 MiB gate)
+to `$MAKEFUN_OUTPUT_DIR/entry.png` (`MAKEFUN_OUTPUT_DIR` defaults
+to `/output`).
 
 ## License
 
